@@ -11,7 +11,7 @@ the mod simply receives no data and stays out of your way.
 1. Install **Fabric Loader** for Minecraft **1.21.11**
 2. Drop these into your `mods/` folder:
    - `teamchat-mod-1.0.0.jar` (this mod)
-   - **Fabric API** `0.141.4+1.21.11` (required)
+   - **Fabric API** `0.141.4 + 1.21.11` (required)
    - *optional:* **ModMenu** for in-list settings access
 3. Launch Minecraft and join a server running the TeamChat plugin
 
