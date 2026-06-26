@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/29398105/README.md)
 # AL-TeamChatMod
 
 Optional **client-side Fabric mod** for the TeamChat Plugin.
