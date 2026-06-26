@@ -6,6 +6,8 @@ Displays the team chat as a clean **overlay** on your screen.
 Without the server plugin (or without the `teamchat.use` permission), nothing happens,
 the mod simply receives no data and stays out of your way.
 
+You can find the TeamChat Plugin [here](https://www.spigotmc.org/resources/al-teamchat-mod-integration.136533/)
+
 ## Installation
 
 1. Install **Fabric Loader** for Minecraft **1.21.11**
