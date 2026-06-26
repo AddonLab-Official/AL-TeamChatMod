@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "teamchatmod",
+  "version": "${version}",
+  "name": "AL-TeamChatMod",
+  "description": "Client-side overlay for the TeamChat plugin. Without the plugin it does nothing.",
+  "authors": ["AddonLab"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.qenox.teamchatmod.TeamChatModClient"],
+    "modmenu": ["de.qenox.teamchatmod.gui.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
